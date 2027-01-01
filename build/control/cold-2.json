@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "cold-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "LUNARLINK",
+    "##A#U####",
+    "##N#K####",
+    "KRISHAN##",
+    "#I#######",
+    "#T#######",
+    "GUKESH###",
+    "O########",
+    "AUSTRALIA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "LUNARLINK",
+      "clue": "SpaceX has asked US regulators to approve 605 satellites for its ___ network",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-11026446/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "NANI",
+      "clue": "___ and Chiranjeevi compared their first pay cheques in a preview of Megaverse on Netflix",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nani says his first fee was Rs 2,500, Chiranjeevi received Rs 1,100 for debut film",
+        "url": "https://indianexpress.com/article/entertainment/telugu/nani-says-his-first-fee-was-rs-2500-chiranjeevi-received-rs-1100-for-debut-film-11026717/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RUKH",
+      "clue": "Shah ___ Khan won the Koffee Awards honour for best male guest of all time",
+      "topic": "entertainment",
+      "source": {
+        "title": "Koffee With Karan’s Koffee Awards: Shah Rukh Khan wins despite being a no-show",
+        "url": "https://indianexpress.com/article/entertainment/web-series/koffee-with-karan-koffee-awards-winners-list-shah-rukh-khan-ravi-kishan-ibrahim-ali-khan-kareena-kapoor-11027359/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KRISHAN",
+      "clue": "Indian judo coach Lal ___ Baghel wants athletes to understand how gravity affects each move",
+      "topic": "sports",
+      "source": {
+        "title": "Judo is a game of biomechanics and balance, not brute power: What Indian coaches don’t know",
+        "url": "https://indianexpress.com/article/sports/judo-biomechanices-balance-indian-coaches-olympics-11026416/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "RITU",
+      "clue": "The BJP chose Assembly Speaker ___ Khanduri to lead its Uttarakhand election campaign committee",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP’s big women push for Uttarakhand polls, appoints Ritu Khanduri as campaign panel head",
+        "url": "https://indianexpress.com/article/political-pulse/bjp-women-push-for-uttarakhand-polls-ritu-khanduri-campaign-panel-head-11027053/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "GUKESH",
+      "clue": "Javokhir Sindarov changed his opinion of ___ during their world title match in Geneva",
+      "topic": "sports",
+      "source": {
+        "title": "Javokhir Sindarov: ‘Gukesh is truly classy… Magnus often looked down on lot of people’",
+        "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "answer": "GOA",
+      "clue": "Arijit Singh swapped his car for a scooter to reach a concert in ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arijit Singh reaches Goa concert on a scooter amid traffic jam, fans say, ‘Mad respect’",
+        "url": "https://indianexpress.com/article/entertainment/music/arijit-singh-earns-mad-respect-from-fans-after-he-reaches-goa-concert-on-a-scooter-11026391/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "AUSTRALIA",
+      "clue": "___ and New Zealand drew the third Test after rain washed out the final day",
+      "topic": "sports",
+      "source": {
+        "title": "Updated WTC Points Table as Australia vs New Zealand 3rd Test ends in draw: What it means for India",
+        "url": "https://indianexpress.com/article/sports/cricket/updated-wtc-points-table-australia-new-zealand-india-scenario-11026733/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "KRISHAN"
+        },
+        {
+          "word": "6A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "7A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "3D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "5D",
+          "guess": "RITU"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1A",
+          "guess": "LUNARLINK"
+        },
+        {
+          "word": "2D",
+          "guess": "NANI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "2D",
+          "guess": "NANI"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1A",
+          "guess": "LUNARLINK"
+        },
+        {
+          "word": "5D",
+          "guess": "RITU"
+        },
+        {
+          "word": "6A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "7A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RITU"
+        },
+        {
+          "word": "1A",
+          "guess": "LUNARLINK"
+        },
+        {
+          "word": "3D",
+          "guess": "RUKH"
+        },
+        {
+          "word": "6A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "6D",
+          "guess": "GOA"
+        },
+        {
+          "word": "2D",
+          "guess": "NANI"
+        },
+        {
+          "word": "7A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

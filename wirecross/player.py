@@ -15,6 +15,24 @@ or after about while during before into out over up will would than also said mo
 """.split())
 
 
+def stem(word: str) -> str:
+    """Fold common English suffixes so singular/plural clues can meet in the text."""
+    lowered = word.lower()
+    if len(lowered) > 4 and lowered.endswith("ies"):
+        folded = lowered[:-3] + "y"
+    elif len(lowered) > 4 and lowered.endswith(("ses", "xes", "zes", "ches", "shes")):
+        folded = lowered[:-2]
+    elif len(lowered) > 3 and lowered.endswith("s") and not lowered.endswith(("ss", "us", "is")):
+        folded = lowered[:-1]
+    elif len(lowered) > 5 and lowered.endswith("ing"):
+        folded = lowered[:-3]
+    elif len(lowered) > 4 and lowered.endswith("ed"):
+        folded = lowered[:-2]
+    else:
+        folded = lowered
+    return lowered if len(folded) < 3 or folded in COMMON else folded
+
+
 @dataclass(frozen=True)
 class Guess:
     text: str
@@ -25,16 +43,18 @@ class Reader:
     def __init__(self, articles: tuple[str, ...]):
         sentences = [line for article in articles for line in re.split(r"\n|(?<=[.!?])\s+", article)]
         self.passages = [re.findall(r"[A-Za-z]+|[0-9]+", plain(s)) for s in sentences]
-        self.terms = [set(map(str.lower, words)) - COMMON for words in self.passages]
+        self.terms = [{stem(word) for word in words if word.lower() not in COMMON}
+                      for words in self.passages]
         df = Counter(t for terms in self.terms for t in terms)
         self.idf = {t: 1 + math.log((1 + len(sentences)) / (1 + count)) for t, count in df.items()}
 
     def retrieve(self, slot: Slot) -> list[Guess]:
         """Score visible tokens by lexical evidence and the neighbours of a gap."""
-        query = set(tokens(slot.clue))
+        query = {stem(word) for word in tokens(slot.clue)}
         left, gap, right = slot.clue.partition("___")
-        prior = (tokens(left) or [None])[-1] if gap else None
-        following = (tokens(right) or [None])[0]
+        left_words, right_words = tokens(left), tokens(right)
+        prior = stem(left_words[-1]) if gap and left_words else None
+        following = stem(right_words[0]) if right_words else None
         scores = {}
         for words, terms in zip(self.passages, self.terms):
             overlap = query & terms
@@ -43,10 +63,10 @@ class Reader:
             relevance = sum(self.idf[w] for w in sorted(overlap)) / math.sqrt(len(terms))
             for i, raw in enumerate(words):
                 word = raw.lower()
-                if len(word) != len(slot.cells) or not raw.isalpha() or word in query or word in COMMON:
+                if len(word) != len(slot.cells) or not raw.isalpha() or stem(word) in query or word in COMMON:
                     continue
-                neighbours = int(i > 0 and words[i - 1].lower() == prior)
-                neighbours += int(i + 1 < len(words) and words[i + 1].lower() == following)
+                neighbours = int(i > 0 and stem(words[i - 1]) == prior)
+                neighbours += int(i + 1 < len(words) and stem(words[i + 1]) == following)
                 score = relevance + 1.7 * neighbours + 0.6 * raw[0].isupper()
                 if score >= 2.0:
                     scores[word] = max(scores.get(word, 0), score)

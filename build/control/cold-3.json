@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "cold-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##S#JUDGE",
+    "##A###R##",
+    "A#KISHORE",
+    "UPI###U##",
+    "R##HUMPY#",
+    "A#####A##",
+    "##FAHADH#",
+    "######I##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SAKI",
+      "clue": "Akane Yamaguchi lost to 17-year-old ___ Matsumoto in the Japanese national badminton semi-finals",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager stuns 3-time World Champ Akane Yamaguchi at Japan nationals in new 15 points system",
+        "url": "https://indianexpress.com/article/sports/badminton/akane-yamaguchi-teenager-japan-nationals-new-15-point-system-11028388/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "JUDGE",
+      "clue": "___ Edward Davila found that Google, Meta and TikTok were unlikely to prevail on free speech grounds",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-11027888/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "DROUPADI",
+      "clue": "President ___ Murmu will launch a daily rail link between Puri and Badampahad in Odisha",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Droupadi Murmu to flag off Puri-Badampahad Express on January 1: Check route, stops, timings",
+        "url": "https://indianexpress.com/article/india/puri-badampahad-express-route-stops-timings-11028684/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "AURA",
+      "clue": "Diljit Dosanjh said preparations were complete for his ___ Tour finale in Ludhiana",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Coming there out of love’: Diljit Dosanjh on Ludhiana Aura Tour rumours ahead of concert",
+        "url": "https://indianexpress.com/article/entertainment/music/diljit-dosanjh-on-ludhiana-aura-tour-rumours-ahead-of-concert-11027972/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "KISHORE",
+      "clue": "Surve recalled winning praise from ___ Kumar in the recording studio but never seeing his name in the credits",
+      "topic": "entertainment",
+      "source": {
+        "title": "Man behind Shah Rukh Khan’s iconic whistles never got the credit; Kishore Kumar called him ‘flawless’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-iconic-whistles-nagesh-surve-never-got-credit-kishore-kumar-called-him-flawless-11028080/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "UPI",
+      "clue": "NPCI gave payment apps another year to meet its 30% limit on ___ transaction volumes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PhonePe, Google Pay get more time as NPCI defers 30% cap on UPI market share to Dec 2027",
+        "url": "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "HUMPY",
+      "clue": "The schoolgirl from Harrow beat India's Koneru ___ on her way to the knockout rounds",
+      "topic": "sports",
+      "source": {
+        "title": "Bodhana Sivanandan, 11, defeats 4 world champs to claim World Blitz silver",
+        "url": "https://indianexpress.com/article/sports/chess/bodhana-sivanandan11-defeats-4-world-champs-to-claim-world-blitz-silver-11027492/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "FAHADH",
+      "clue": "___ Faasil's Tamil thriller Asareeri will miss its planned New Year's Day opening",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fahadh Faasil, C Prem Kumar’s Asareeri postponed; makers explain decision",
+        "url": "https://indianexpress.com/article/entertainment/tamil/fahadh-faasil-and-c-premkumar-film-asareeri-postponed-11028028/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SAKI"
+        },
+        {
+          "word": "7A",
+          "guess": "HUMPY"
+        },
+        {
+          "word": "3D",
+          "guess": "DROUPADI"
+        },
+        {
+          "word": "5A",
+          "guess": "KISHORE"
+        },
+        {
+          "word": "8A",
+          "guess": "FAHADH"
+        },
+        {
+          "word": "4D",
+          "guess": "AURA"
+        },
+        {
+          "word": "6A",
+          "guess": "UPI"
+        },
+        {
+          "word": "2A",
+          "guess": "JUDGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "KISHORE"
+        },
+        {
+          "word": "8A",
+          "guess": "FAHADH"
+        },
+        {
+          "word": "4D",
+          "guess": "AURA"
+        },
+        {
+          "word": "3D",
+          "guess": "DROUPADI"
+        },
+        {
+          "word": "6A",
+          "guess": "UPI"
+        },
+        {
+          "word": "2A",
+          "guess": "JUDGE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "UPI"
+        },
+        {
+          "word": "3D",
+          "guess": "DROUPADI"
+        },
+        {
+          "word": "2A",
+          "guess": "JUDGE"
+        },
+        {
+          "word": "4D",
+          "guess": "AURA"
+        },
+        {
+          "word": "8A",
+          "guess": "FAHADH"
+        },
+        {
+          "word": "5A",
+          "guess": "KISHORE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

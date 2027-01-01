@@ -1,0 +1,89 @@
+{
+  "beats": [
+    "sports",
+    "entertainment",
+    "current_affairs"
+  ],
+  "training_counts": {
+    "headline / own beat": {
+      "correct": 22,
+      "attempts": 22
+    },
+    "headline / other beat": {
+      "correct": 38,
+      "attempts": 44
+    },
+    "detail / own beat": {
+      "correct": 18,
+      "attempts": 18
+    },
+    "detail / other beat": {
+      "correct": 0,
+      "attempts": 35
+    }
+  },
+  "days": [
+    {
+      "date": "2026-12-29",
+      "layouts": 199,
+      "cold": [
+        8,
+        7,
+        7
+      ],
+      "trained": [
+        6,
+        6,
+        6
+      ],
+      "cold_mix": "7 headline names, details S/E/C = 1/0/0",
+      "trained_mix": "5 headline names, details S/E/C = 1/1/1"
+    },
+    {
+      "date": "2026-12-30",
+      "layouts": 179,
+      "cold": [
+        8,
+        7,
+        7
+      ],
+      "trained": [
+        6,
+        5,
+        6
+      ],
+      "cold_mix": "7 headline names, details S/E/C = 1/0/0",
+      "trained_mix": "5 headline names, details S/E/C = 1/1/1"
+    },
+    {
+      "date": "2026-12-31",
+      "layouts": 212,
+      "cold": [
+        8,
+        6,
+        6
+      ],
+      "trained": [
+        5,
+        5,
+        6
+      ],
+      "cold_mix": "6 headline names, details S/E/C = 2/0/0",
+      "trained_mix": "5 headline names, details S/E/C = 1/1/1"
+    }
+  ],
+  "results": {
+    "cold": {
+      "in_band": 2,
+      "plays": 9,
+      "mean_distance": 1.111,
+      "worst_distance": 2
+    },
+    "trained": {
+      "in_band": 9,
+      "plays": 9,
+      "mean_distance": 0.0,
+      "worst_distance": 0
+    }
+  }
+}

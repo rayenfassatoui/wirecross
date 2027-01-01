@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#GUKESH##",
+    "#O#U####K",
+    "#A#MORCHA",
+    "S##A####R",
+    "P##R#PUNE",
+    "A#######E",
+    "CENTURION",
+    "E#######A",
+    "X########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "GUKESH",
+      "clue": "Javokhir Sindarov changed his opinion of ___ during their world title match in Geneva",
+      "topic": "sports",
+      "source": {
+        "title": "Javokhir Sindarov: ‘Gukesh is truly classy… Magnus often looked down on lot of people’",
+        "url": "https://indianexpress.com/article/sports/chess/javokhir-sindarov-gukesh-truly-classy-magnus-looked-down-people-11027427/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "GOA",
+      "clue": "Arijit Singh swapped his car for a scooter to reach a concert in ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arijit Singh reaches Goa concert on a scooter amid traffic jam, fans say, ‘Mad respect’",
+        "url": "https://indianexpress.com/article/entertainment/music/arijit-singh-earns-mad-respect-from-fans-after-he-reaches-goa-concert-on-a-scooter-11026391/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "KUMAR",
+      "clue": "Ajith ___'s new documentary trailer shows the wheels of his racing car catching fire",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ajith Kumar’s Gladiator trailer shows car catching fire, wife Shalini on race-day nerves",
+        "url": "https://indianexpress.com/article/entertainment/tamil/ajith-kumars-gladiator-trailer-shows-car-catching-fire-wife-shalini-on-race-day-nerves-11027132/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "KAREENA",
+      "clue": "___ Kapoor Khan took the corresponding prize for women",
+      "topic": "entertainment",
+      "source": {
+        "title": "Koffee With Karan’s Koffee Awards: Shah Rukh Khan wins despite being a no-show",
+        "url": "https://indianexpress.com/article/entertainment/web-series/koffee-with-karan-koffee-awards-winners-list-shah-rukh-khan-ravi-kishan-ibrahim-ali-khan-kareena-kapoor-11027359/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "MORCHA",
+      "clue": "Mahila ___ president Ruchi Bhatt will oversee a drive to reach women voters",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP’s big women push for Uttarakhand polls, appoints Ritu Khanduri as campaign panel head",
+        "url": "https://indianexpress.com/article/political-pulse/bjp-women-push-for-uttarakhand-polls-ritu-khanduri-campaign-panel-head-11027053/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "SPACEX",
+      "clue": "___ has asked US regulators to approve 605 satellites for its Lunarlink network",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-11026446/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "PUNE",
+      "clue": "___ police issued 5,400 traffic tickets during a month-long trial on Fergusson College Road",
+      "topic": "current_affairs",
+      "source": {
+        "title": "5400 challans, 0 constables: How AI improved traffic on Pune road",
+        "url": "https://indianexpress.com/article/cities/pune/pune-artificial-intelligence-experiment-on-fergusson-college-road-traffic-movement-without-constable-11027408/",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CENTURION",
+      "clue": "New Zealand narrowly held second place behind South Africa, who beat England at ___",
+      "topic": "sports",
+      "source": {
+        "title": "Updated WTC Points Table as Australia vs New Zealand 3rd Test ends in draw: What it means for India",
+        "url": "https://indianexpress.com/article/sports/cricket/updated-wtc-points-table-australia-new-zealand-india-scenario-11026733/",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "CENTURION"
+        },
+        {
+          "word": "1A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "2D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "1D",
+          "guess": "GOA"
+        },
+        {
+          "word": "5D",
+          "guess": "SPACEX"
+        },
+        {
+          "word": "6A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "3D",
+          "guess": "KAREENA"
+        },
+        {
+          "word": "1D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "5D",
+          "guess": "SPACEX"
+        },
+        {
+          "word": "6A",
+          "guess": "HOME"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MORCHA"
+        },
+        {
+          "word": "6A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "KUMAR"
+        },
+        {
+          "word": "5D",
+          "guess": "SPACEX"
+        },
+        {
+          "word": "1A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "1D",
+          "guess": "GOA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

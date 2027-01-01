@@ -44,12 +44,24 @@ class Slot:
     cells: tuple[Cell, ...]
 
 
+FIELDS = ("title", "published_date", "topic", "url", "body")
+
+
 def read_day(path: Path) -> list[Article]:
     day = date.fromisoformat(path.stem).isoformat()
-    entries = json.loads(path.read_text(encoding="utf-8"))
+    try:
+        entries = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as error:
+        raise ValueError(f"{path.name}: invalid JSON: {error}") from error
+    if not isinstance(entries, list):
+        raise ValueError(f"{day}: news file must contain a JSON list")
     stories = []
     seen = set()
     for item in entries:
+        if not isinstance(item, dict) or set(item) != set(FIELDS):
+            raise ValueError(f"{day}: each news item needs exactly {', '.join(FIELDS)}")
+        if not all(isinstance(item[field], str) for field in FIELDS):
+            raise ValueError(f"{day}: news item fields must be strings")
         story = Article(**item)
         if story.published_date != day:
             raise ValueError(f"{day}: wrong publication date for {story.title}")

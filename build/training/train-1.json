@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "###K#####",
+    "##GOA####",
+    "###L##K##",
+    "#ODISHA#L",
+    "####H#N#A",
+    "####A#G#N",
+    "#ANDHRA#K",
+    "######N#A",
+    "GAGANYAAN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "KOLI",
+      "clue": "Prajakta who made her international runway debut at the Grand Palais in Paris",
+      "topic": "entertainment",
+      "source": {
+        "title": "Prajakta Koli on representing India at Grand Palais and Harry Potter series sets: ‘Still pinching myself’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/prajakta-koli-on-representing-india-at-grand-palais-and-harry-potter-series-sets-11019408/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "GOA",
+      "clue": "Shriya Sharma shared footage of her beach wedding to Srijan Jha in ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kasautii Zindagi Kay actor Shriya Sharma ties the knot in Goa. Watch",
+        "url": "https://indianexpress.com/article/entertainment/television/kasautii-zindagi-kay-actor-shriya-sharma-ties-the-knot-in-goa-watch-11019773/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "KANGANA",
+      "clue": "Ranaut who posted a pastel portrait of Shraddha Kapoor on Instagram to celebrate Eetha",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Your time is now my friend’: Kangana Ranaut praises ‘beautiful’ Shraddha Kapoor’s performance in Eetha",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kangana-ranaut-praises-beautiful-shraddha-kapoors-performance-in-eetha-11020076/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ODISHA",
+      "clue": "The Cabinet approved two freight lines serving the Talcher coalfields in ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In a first, Cabinet clears Rs 11,220 crore rail project under highways-style private funding model",
+        "url": "https://indianexpress.com/article/business/cabinet-crore-rail-project-under-highways-style-private-funding-model-odisha-ham-11019689/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "SHAH",
+      "clue": "Home Minister Amit ___ and Defence Minister Rajnath Singh attended the meeting",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Quota law, trade pacts: NDA rallies behind PM Modi; Kiren Rijiju hits out at Opposition",
+        "url": "https://indianexpress.com/article/india/nda-parliamentary-party-felicitates-pm-modi-quota-law-trade-deals-11019305/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "LANKAN",
+      "clue": "Arshdeep later caught Kamindu Mendis to halt a Sri ___ fightback",
+      "topic": "sports",
+      "source": {
+        "title": "Arshdeep Singh’s new-ball burst dents Lankan hopes, helps India seal series",
+        "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-bowlers-india-defeat-sri-lanka-seal-series-2nd-t20i-11020113/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ANDHRA",
+      "clue": "In Rajkot, Nitish Kumar Reddy scored 76 and took two wickets as ___ edged Vidarbha by one run",
+      "topic": "sports",
+      "source": {
+        "title": "Yashasvi Jaiswal hits third straight Vijay Hazare ton a day after ODI omission",
+        "url": "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-third-straight-vijay-hazare-ton-odi-omission-wrap-11019992/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GAGANYAAN",
+      "clue": "India now plans to launch the first uncrewed ___ test flight in early 2027",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gaganyaan delay: India’s first uncrewed space mission pushed to 2027",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-first-uncrewed-g1-mission-delayed-2027-jitendra-singh-11019342/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ANDHRA"
+        },
+        {
+          "word": "6D",
+          "guess": "LANKAN"
+        },
+        {
+          "word": "8A",
+          "guess": "GAGANYAAN"
+        },
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "2A",
+          "guess": "GOA"
+        },
+        {
+          "word": "1D",
+          "guess": "KOLI"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "GOA"
+        },
+        {
+          "word": "1D",
+          "guess": "KOLI"
+        },
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "8A",
+          "guess": "GAGANYAAN"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "GAGANYAAN"
+        },
+        {
+          "word": "5D",
+          "guess": "SHAH"
+        },
+        {
+          "word": "4A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3D",
+          "guess": "KANGANA"
+        },
+        {
+          "word": "1D",
+          "guess": "KOLI"
+        },
+        {
+          "word": "2A",
+          "guess": "GOA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

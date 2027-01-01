@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "cold-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "SERVICES#",
+    "#######I#",
+    "##B####N#",
+    "##A#KING#",
+    "#KIYA##U#",
+    "##N#M##R#",
+    "##S#BJP##",
+    "####L####",
+    "#STEEL###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SERVICES",
+      "clue": "Arzan Nagwaswalla took all five wickets as ___ slumped to 27 for five against Gujarat",
+      "topic": "sports",
+      "source": {
+        "title": "Arzan Nagwaswalla lost his swing to injury. Now, he takes first fifer since 2023",
+        "url": "https://indianexpress.com/article/sports/cricket/arzan-nagwaswalla-lost-swing-injury-first-fifer-2023-11026067/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "SINGUR",
+      "clue": "Suvendu Adhikari said 510 ___ landowners had consented to provide land for JSW Group",
+      "topic": "current_affairs",
+      "source": {
+        "title": "510 Singur landowners have agreed to hand over 150 acres for JSW project: Suvendu",
+        "url": "https://indianexpress.com/article/cities/kolkata/singur-jsw-industrial-project-land-acquisition-11025981/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BAINS",
+      "clue": "Indian runner Harmilan ___ announced on Instagram that WWE had invited her for a tryout",
+      "topic": "sports",
+      "source": {
+        "title": "Who is Harmilan Bains, double Asian Games medallist, selected for WWE tryouts",
+        "url": "https://indianexpress.com/article/sports/harmilan-bains-double-asian-games-medallist-profile-wwe-tryouts-11025663/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan brought back a song from Baadshah for the latest ___ promo",
+      "topic": "entertainment",
+      "source": {
+        "title": "SRK, Suhana, Baadshah throwback: What’s in King’s new promo released after Durga Puja scene row",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-shah-rukh-khan-drops-new-promo-featuring-suhana-after-durga-puja-scene-row-11025878/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "KAMBLE",
+      "clue": "Sayli ___ Patil and Ashish Kulkarni plan a world tour after winning Indian Idol Legends Return",
+      "topic": "entertainment",
+      "source": {
+        "title": "Indian Idol Legends Return winners Sayli Kamble Patil and Ashish Kulkarni: ‘Planning a world tour now’",
+        "url": "https://indianexpress.com/article/entertainment/television/indian-idol-legends-winners-sayli-kamble-patil-and-ashish-kulkarni-future-plans-11025477/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "KIYA",
+      "clue": "Piyush Mishra recalled how close he came to starring in Maine Pyar ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Was Piyush Mishra offered Salman Khan’s role in Maine Pyar Kiya? Actor says ‘it is half true’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/was-piyush-mishra-offered-salman-khans-role-in-maine-pyar-kiya-actor-says-it-is-half-true-11025694/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "BJP",
+      "clue": "The ___ replaced Sharda Devi with Sapam Ranjan Singh as its Manipur president",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Manipur rejig before polls, BJP names new chief; Biren Singh back on centre stage",
+        "url": "https://indianexpress.com/article/political-pulse/manipur-bjp-chief-sapam-ranjan-singh-biren-11026016/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "STEEL",
+      "clue": "Tata ___ Chess India will now offer points towards qualification for the Candidates Tournament",
+      "topic": "sports",
+      "source": {
+        "title": "Tata Steel Chess India earns place in FIDE Circuit 2026–27",
+        "url": "https://indianexpress.com/article/sports/chess/tata-steel-chess-india-fide-circuit-2026-27-viswanathan-anand-11026086/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SERVICES"
+        },
+        {
+          "word": "4D",
+          "guess": "KAMBLE"
+        },
+        {
+          "word": "7A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "3D",
+          "guess": "BAINS"
+        },
+        {
+          "word": "2D",
+          "guess": "SINGUR"
+        },
+        {
+          "word": "5A",
+          "guess": "KIYA"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "BJP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "KAMBLE"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "KIYA"
+        },
+        {
+          "word": "2D",
+          "guess": "SINGUR"
+        },
+        {
+          "word": "7A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "3D",
+          "guess": "BAINS"
+        },
+        {
+          "word": "6A",
+          "guess": "BJP"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "KAMBLE"
+        },
+        {
+          "word": "6A",
+          "guess": "BJP"
+        },
+        {
+          "word": "2D",
+          "guess": "SINGUR"
+        },
+        {
+          "word": "7A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "5A",
+          "guess": "KIYA"
+        },
+        {
+          "word": "3D",
+          "guess": "BAINS"
+        },
+        {
+          "word": "4A",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

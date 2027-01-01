@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import random
+import re
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from functools import lru_cache
@@ -41,6 +42,18 @@ class Placement:
 Layout = tuple[Placement, ...]
 # Direction None denotes an already crossed tile.
 Board = dict[Cell, tuple[str, Optional[bool]]]
+
+
+@lru_cache(maxsize=4096)
+def clue_letters(text: str) -> str:
+    """Strip clue punctuation so answer checks also catch cross-word substrings."""
+    return re.sub("[^A-Z]", "", text.upper())
+
+
+def clashes(first: Entry, second: Entry) -> bool:
+    """True when either answer is spelled out inside the other clue."""
+    return (first.answer in clue_letters(second.clue)
+            or second.answer in clue_letters(first.clue))
 
 
 def fits(board: Board, path: Path, answer: str) -> bool:
@@ -107,7 +120,7 @@ def layouts(entries: list[Entry], seed: str, trials: int = 240) -> list[Layout]:
                 route = trace(cell, not axis, offset, len(entry.answer))
                 if route is None or not fits(board, route, entry.answer):
                     continue
-                if not answers.isdisjoint(entry.mentions) or any(entry.answer in p.entry.mentions for p in path):
+                if any(clashes(entry, placed.entry) for placed in path):
                     continue  # don't give an answer away in another clue
                 result = extend(entry, route)
                 if result:

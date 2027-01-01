@@ -1,0 +1,57 @@
+WIRECROSS / FIVE ONLINE UPDATES
+Each row shows this round's hits/attempts and the change in estimated solve probability.
+Headline = answer in the story title. Other answers are details. S/E/C = sports,
+entertainment, current affairs. No update for clues left untried after a quit.
+The cold comparison uses the same candidate grids without past feedback; it is not replayed.
+Risk = expected words outside 5-6. Selection penalizes mean and worst-reader risk.
+Only updated estimates carry forward; the next edition has different stories.
+
+ROUND 1  |  2026-12-24
+  sports_fan: 6/8 (finished); entertainment_fan: 4/8 (quit after 8); current_affairs_fan: 6/8 (finished)
+  headline / own beat     5/5 right       66.7% -> 87.5%
+  headline / other beat   8/10 right      66.7% -> 76.9%
+  detail / own beat       3/3 right       66.7% -> 83.3%
+  detail / other beat     0/6 right       66.7% -> 22.2%
+  Played: 5 headline names, details S/E/C = 1/0/2.
+  With no earlier learning: 5 headline names, details S/E/C = 1/0/2; 0 answers differ.
+  Estimated risk on this grid before -> after update (S/E/C): 0.60 -> 0.46, 0.60 -> 0.55, 0.60 -> 0.49.
+
+ROUND 2  |  2026-12-25
+  sports_fan: 5/8 (quit after 8); entertainment_fan: 5/8 (finished); current_affairs_fan: 6/8 (finished)
+  headline / own beat     5/5 right       87.5% -> 92.3%
+  headline / other beat   8/10 right      76.9% -> 78.3%
+  detail / own beat       3/3 right       83.3% -> 88.9%
+  detail / other beat     0/6 right       22.2% -> 13.3%
+  Played: 5 headline names, details S/E/C = 0/1/2.
+  With no earlier learning: 5 headline names, details S/E/C = 0/1/2; 0 answers differ.
+  Estimated risk on this grid before -> after update (S/E/C): 0.49 -> 0.40, 0.46 -> 0.38, 0.49 -> 0.45.
+
+ROUND 3  |  2026-12-26
+  sports_fan: 5/8 (quit after 8); entertainment_fan: 6/8 (finished); current_affairs_fan: 5/8 (finished)
+  headline / own beat     4/4 right       92.3% -> 94.1%
+  headline / other beat   8/8 right       78.3% -> 83.9%
+  detail / own beat       4/4 right       88.9% -> 92.3%
+  detail / other beat     0/8 right       13.3% -> 8.7%
+  Played: 4 headline names, details S/E/C = 1/2/1.
+  With no earlier learning: 4 headline names, details S/E/C = 1/1/2; 7 answers differ.
+  Estimated risk on this grid before -> after update (S/E/C): 0.53 -> 0.43, 0.40 -> 0.27, 0.53 -> 0.43.
+
+ROUND 4  |  2026-12-27
+  sports_fan: 5/8 (quit after 8); entertainment_fan: 3/8 (quit after 7); current_affairs_fan: 4/8 (finished)
+  headline / own beat     3/3 right       94.1% -> 95.0%
+  headline / other beat   4/6 right       83.9% -> 81.1%
+  detail / own beat       5/5 right       92.3% -> 94.4%
+  detail / other beat     0/9 right       8.7% -> 6.2%
+  Played: 3 headline names, details S/E/C = 2/1/2.
+  With no earlier learning: 2 headline names, details S/E/C = 1/2/3; 5 answers differ.
+  Estimated risk on this grid before -> after update (S/E/C): 0.44 -> 0.47, 1.04 -> 1.11, 0.53 -> 0.59.
+
+ROUND 5  |  2026-12-28
+  sports_fan: 5/8 (quit after 8); entertainment_fan: 6/8 (finished); current_affairs_fan: 7/8 (finished)
+  headline / own beat     5/5 right       95.0% -> 96.0%
+  headline / other beat   10/10 right     81.1% -> 85.1%
+  detail / own beat       3/3 right       94.4% -> 95.2%
+  detail / other beat     0/6 right       6.2% -> 5.3%
+  Played: 5 headline names, details S/E/C = 0/1/2.
+  With no earlier learning: 5 headline names, details S/E/C = 0/1/2; 0 answers differ.
+  Estimated risk on this grid before -> after update (S/E/C): 0.46 -> 0.37, 0.27 -> 0.20, 0.47 -> 0.53.

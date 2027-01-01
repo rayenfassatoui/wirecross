@@ -1,14 +1,16 @@
 from datetime import date
 from pathlib import Path
 from tempfile import TemporaryDirectory
+import json
 import unittest
 
+from wirecross.contract import check as check_contract
 from wirecross.editor import Entry, extract, standalone
 from wirecross.experiment import play, run
-from wirecross.grid import fits, layouts, trace
+from wirecross.grid import clashes, clue_letters, fits, layouts, trace
 from wirecross.learning import Editor, expected_miss
 from wirecross.news import Article, Slot, read_day, reading_list
-from wirecross.player import Guess, Reader
+from wirecross.player import Guess, Reader, stem
 from wirecross.referee import referee
 
 
@@ -31,6 +33,14 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual(next(other.play((slot,))), ("1A", ""))
         # Reusing the same reader on a second puzzle cannot carry over a guess.
         self.assertEqual(next(other.play((slot,))), ("1A", ""))
+
+    def test_singular_and_plural_forms_share_evidence(self):
+        self.assertEqual(stem("satellites"), stem("satellite"))
+        self.assertEqual(stem("stories"), "story")
+        self.assertEqual(stem("news"), "news")
+        reader = Reader(("The satellite network will reach the Moon.",))
+        slot = Slot("1A", "A new satellites plan aims for the ___", tuple((0, i) for i in range(4)))
+        self.assertEqual(reader.retrieve(slot)[0].text, "MOON")
 
     def test_confirmed_crossing_overturns_an_initial_preference(self):
         slot = Slot("2D", "City", ((1, 2), (2, 2), (3, 2), (4, 2)))
@@ -93,6 +103,18 @@ class GridTests(unittest.TestCase):
         self.assertNotIn("RAHUL", options)
         self.assertEqual(options["BOSE"], "Maya who won her first title in Delhi on Saturday")
 
+    def test_cross_clue_answers_are_checked_across_punctuation(self):
+        story = Article("Delhi wins", "2026-12-24", "sports", "https://example.org/a", "Delhi beat Surat.")
+        other = Article("Device news", "2026-12-24", "current_affairs", "https://example.org/b", "Device test.")
+        india = Entry(story, "INDIA", "A different clue", False, 0, frozenset())
+        idol = Entry(other, "CONTEST", "An Indian Idol winner, 2026", False, 0, frozenset())
+        devi = Entry(story, "DEVI", "Another different clue", False, 0, frozenset())
+        device = Entry(other, "TOOL", "Device information was collected", False, 0, frozenset())
+        self.assertTrue(clashes(india, idol))
+        self.assertTrue(clashes(devi, device))
+        self.assertEqual(clue_letters("An Indian Idol, 2026!"), "ANINDIANIDOL")
+        self.assertFalse(clashes(devi, Entry(other, "PLANET", "A different clue", False, 0, frozenset())))
+
     def test_time_references_and_missing_units_keep_their_context(self):
         self.assertEqual(standalone("The final in ___ was the following day", "Heats began on May 12."),
                          "Heats began on May 12. The final in ___ was the following day")
@@ -105,6 +127,7 @@ class GridTests(unittest.TestCase):
         stories = read_day(NEWS / "2026-12-24.json")
         slate = layouts(extract(stories), "2026-12-24", trials=36)
         puzzle, _ = play("practice", stories, Editor().choose(slate))
+        self.assertEqual(check_contract(puzzle), [])
         grid = puzzle["grid"]
         cells = {(r, c): ch for r, row in enumerate(grid) for c, ch in enumerate(row) if ch != "#"}
         reached = set()
@@ -142,3 +165,28 @@ class GridTests(unittest.TestCase):
             misleading.write_bytes((NEWS / "2026-12-24.json").read_bytes())
             with self.assertRaisesRegex(ValueError, "wrong publication date"):
                 read_day(misleading)
+
+    def test_malformed_news_files_fail_with_clear_value_errors(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "2026-12-25.json"
+            cases = [
+                ("not json", "invalid JSON"),
+                ("{}", "JSON list"),
+                (json.dumps([{"title": "Only a title"}]), "needs exactly"),
+                (json.dumps([{**item, "extra": "x"} for item in
+                             json.loads((NEWS / "2026-12-25.json").read_text())[:1]]), "needs exactly"),
+                (json.dumps([{**item, "body": 7} for item in
+                             json.loads((NEWS / "2026-12-25.json").read_text())[:1]]), "must be strings"),
+            ]
+            for text, message in cases:
+                with self.subTest(message=message):
+                    path.write_text(text, encoding="utf-8")
+                    with self.assertRaisesRegex(ValueError, message):
+                        read_day(path)
+
+    def test_contract_rejects_tampered_puzzle(self):
+        stories = read_day(NEWS / "2026-12-24.json")
+        slate = layouts(extract(stories), "2026-12-24", trials=36)
+        puzzle, _ = play("practice", stories, Editor().choose(slate))
+        puzzle["words"][0]["clue"] += " " + puzzle["words"][0]["answer"]
+        self.assertTrue(any("contains the answer" in error for error in check_contract(puzzle)))

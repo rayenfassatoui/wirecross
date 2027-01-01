@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "####W#J##",
+    "VEERE#O##",
+    "####S#H##",
+    "#PONTING#",
+    "#U#######",
+    "#N#######",
+    "LEBRON###",
+    "##J######",
+    "#APPU####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "WEST",
+      "clue": "___ Bengal plans to double annual Kanyaratna payments for girls to Rs 2,000 in 2027",
+      "topic": "current_affairs",
+      "source": {
+        "title": "West Bengal to double Kanyaratna aid to Rs 2,000; expand scholarships for Classes 5-8",
+        "url": "https://indianexpress.com/article/education/west-bengal-12000-ssk-primary-schools-upgrade-kanyaratna-hike-nep-suvendu-adhikari-11022028/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "JOHN",
+      "clue": "Hannah Dodd plays Francesca opposite Masali Baduza as Michaela, a cousin of Francesca's late husband ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bridgerton Season 5 teaser: Francesca takes the lead as the show explores queer romance",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/bridgerton-season-5-teaser-francesca-shonda-rhimes-queer-romance-may-2027-11021564/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "VEERE",
+      "clue": "Sachdev first considered using the song while working on Rhea Kapoor's ___ Di Wedding",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Ranveer Singh suggested Hanumankind for Dhurandhar,’ reveals Shashwat Sachdev",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-singh-suggested-hanumankind-for-dhurandhar-reveals-shashwat-sachdev-11021765/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "PONTING",
+      "clue": "Ricky ___ wants Australia to try a new opening pair in India",
+      "topic": "sports",
+      "source": {
+        "title": "For BGT in India, Ricky Ponting throws up unusual option as opener for Australia",
+        "url": "https://indianexpress.com/article/sports/cricket/india-australia-border-gavaskar-trophy-cameron-green-11021691/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "PUNE",
+      "clue": "The Karnataka shooter overtook Mehuli Ghosh after the 14th shot in the 10m final in ___",
+      "topic": "sports",
+      "source": {
+        "title": "Meghana Sajjanar won Asian bronze when 8 months pregnant. Now she’s a National champ 9 months after delivering babygirl",
+        "url": "https://indianexpress.com/article/sports/meghana-sajjanar-national-air-rifle-title-pregnant-comeback-11022102/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LEBRON",
+      "clue": "___ James beat his old team but could not shake off his son",
+      "topic": "sports",
+      "source": {
+        "title": "Who won the NBA’s first father-son duel when LeBron James faced off against Bronny?",
+        "url": "https://indianexpress.com/article/sports/basketball/lebron-bronny-first-father-son-nba-game-76ers-beat-lakers-11021907/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 3,
+      "answer": "BJP",
+      "clue": "The ___ and its ally secured 18 seats in Chandigarh's municipal elections",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP-SAD wins Chandigarh ahead of Punjab elections, AAP faces a rout",
+        "url": "https://indianexpress.com/article/political-pulse/in-battle-for-chandigarh-bjp-trumps-congress-aap-routed-11021776/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "APPU",
+      "clue": "Journalist Bijin Jose named his assistant ___ and gave it read-only access to Gmail for a morning digest",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "4A",
+          "guess": "PONTING"
+        },
+        {
+          "word": "5A",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "1D",
+          "guess": "WEST"
+        },
+        {
+          "word": "6D",
+          "guess": "BJP"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "VEERE"
+        },
+        {
+          "word": "2D",
+          "guess": "JOHN"
+        },
+        {
+          "word": "1D",
+          "guess": "WEST"
+        },
+        {
+          "word": "4A",
+          "guess": "PONTING"
+        },
+        {
+          "word": "5A",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "6D",
+          "guess": "BJP"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "APPU"
+        },
+        {
+          "word": "6D",
+          "guess": "BJP"
+        },
+        {
+          "word": "1D",
+          "guess": "WEST"
+        },
+        {
+          "word": "4A",
+          "guess": "PONTING"
+        },
+        {
+          "word": "5A",
+          "guess": "LEBRON"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

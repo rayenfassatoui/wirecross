@@ -6,6 +6,7 @@ import json
 from datetime import date, timedelta
 from pathlib import Path
 
+from .contract import check as check_contract
 from .editor import extract
 from .grid import Layout, layouts, number
 from .learning import Editor, FEATURES, distance
@@ -29,8 +30,12 @@ def play(edition: str, stories: list[Article], layout: Layout):
         words.append({"id": s.id, "direction": "across" if s.id.endswith("A") else "down",
                       "row": r + 1, "col": c + 1, "answer": entry.answer, "clue": s.clue,
                       "topic": entry.story.topic, "source": entry.story.source()})
-    return {"puzzle_id": edition, "news_date": stories[0].published_date, "grid": grid,
-            "words": words, "plays": plays}, entries
+    puzzle = {"puzzle_id": edition, "news_date": stories[0].published_date, "grid": grid,
+              "words": words, "plays": plays}
+    errors = check_contract(puzzle)
+    if errors:
+        raise ValueError(f"{edition}: generated puzzle failed format check: {'; '.join(errors)}")
+    return puzzle, entries
 
 
 def scores(puzzle: dict) -> list[int]:
@@ -122,7 +127,9 @@ def evaluate(editor: Editor, paths: list[Path], out: Path) -> list[dict]:
     return finals
 
 
-def run(news: Path, out: Path, submit_on: date | None = None) -> None:
+def run(news: Path, out: Path, submit_on: date | None = None, robustness: int = 0) -> None:
+    if robustness < 0:
+        raise ValueError("robustness seed count cannot be negative")
     paths = sorted(news.glob("*.json"))
     if len(paths) != 8:
         raise ValueError("supply exactly eight YYYY-MM-DD.json editions (five training, three unseen)")
@@ -140,3 +147,12 @@ def run(news: Path, out: Path, submit_on: date | None = None) -> None:
     (out / "play.html").write_text(template.replace("__EDITIONS__", payload), encoding="utf-8")
     manifest = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
     write_json(out / "editions.json", manifest)
+    if robustness:
+        from .robustness import audit
+
+        report = audit(editor, paths[5:], robustness)
+        write_json(out / "robustness.json", report)
+        cold_row, trained_row = report["results"]["cold"], report["results"]["trained"]
+        print(f"Robustness ({robustness} seeds, {report['trials']} paired slates): "
+              f"cold {cold_row['in_band']}/{cold_row['plays']} in band, "
+              f"trained {trained_row['in_band']}/{trained_row['plays']} in band")

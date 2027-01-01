@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####M####",
+    "####E####",
+    "#P##TOUR#",
+    "#ASIA####",
+    "#Y#N###R#",
+    "##ODISHA#",
+    "###I###J#",
+    "RAMAYANA#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "META",
+      "clue": "Judge Edward Davila found that Google, ___ and TikTok were unlikely to prevail on free speech grounds",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law-11027888/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "PAY",
+      "clue": "Walmart's PhonePe handled 45.3% of all transactions in November, followed by Google ___ at 31.7%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PhonePe, Google Pay get more time as NPCI defers 30% cap on UPI market share to Dec 2027",
+        "url": "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "TOUR",
+      "clue": "Diljit Dosanjh said preparations were complete for his Aura ___ finale in Ludhiana",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Coming there out of love’: Diljit Dosanjh on Ludhiana Aura Tour rumours ahead of concert",
+        "url": "https://indianexpress.com/article/entertainment/music/diljit-dosanjh-on-ludhiana-aura-tour-rumours-ahead-of-concert-11027972/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ASIA",
+      "clue": "The men secured ___'s place through the ICC rankings, while the women qualified through their T20 World Cup finish",
+      "topic": "sports",
+      "source": {
+        "title": "Indian men’s and women’s cricket team book berth for 2028 LA Olympics",
+        "url": "https://indianexpress.com/article/sports/cricket/india-men-women-cricket-teams-qualify-2028-los-angeles-olympics-la28-11028598/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "INDIA",
+      "clue": "Analysts warned that higher global prices could raise costs for cable and car makers in ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US to raise tariffs on refined copper imports from 2027: What it means for India",
+        "url": "https://indianexpress.com/article/business/us-tariffs-refined-copper-imports-rise-15-percent-2027-30-percent-2028-trump-11028623/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "RAJA",
+      "clue": "Faasil plays politician ___ Manickam in his first solo lead role in Tamil cinema",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fahadh Faasil, C Prem Kumar’s Asareeri postponed; makers explain decision",
+        "url": "https://indianexpress.com/article/entertainment/tamil/fahadh-faasil-and-c-premkumar-film-asareeri-postponed-11028028/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "ODISHA",
+      "clue": "President Droupadi Murmu will launch a daily rail link between Puri and Badampahad in ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "President Droupadi Murmu to flag off Puri-Badampahad Express on January 1: Check route, stops, timings",
+        "url": "https://indianexpress.com/article/india/puri-badampahad-express-route-stops-timings-11028684/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "RAMAYANA",
+      "clue": "___ and Dhurandhar 2 each earned more than Rs 1,800 crore worldwide in 2026",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dhurandhar 2, Ramayana power India to Rs 17,903 cr worldwide box office haul in 2026",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/dhurandhar-2-ramayana-power-india-to-rs-17903-cr-worldwide-box-office-2026-11028437/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ASIA"
+        },
+        {
+          "word": "1D",
+          "guess": "META"
+        },
+        {
+          "word": "3A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "8A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "2D",
+          "guess": "PAY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "RAJA"
+        },
+        {
+          "word": "8A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "3A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "1D",
+          "guess": "META"
+        },
+        {
+          "word": "2D",
+          "guess": "PAY"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "META"
+        },
+        {
+          "word": "2D",
+          "guess": "PAY"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "3A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "8A",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

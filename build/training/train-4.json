@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "train-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#####SRI#",
+    "#######N#",
+    "#####C#D#",
+    "###BHATIA",
+    "#####R#A#",
+    "###DIL###",
+    "###U#S###",
+    "CENTRE###",
+    "###T#NANI"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "SRI",
+      "clue": "Dasun Shanaka kept ___ Lanka in contention with 76 from 29 balls",
+      "topic": "sports",
+      "source": {
+        "title": "The takeaway of a dead-rubber game: Captain Shreyas Iyer rediscovers touch",
+        "url": "https://indianexpress.com/article/sports/cricket/india-sri-lanka-third-t20i-pune-shreyas-iyer-clean-sweep-11023219/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "INDIA",
+      "clue": "Hindustan Unilever later acquired the business, and Aarti has since joined Shark Tank ___ as an investor",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From a Mumbai living room to HUL’s acquisition: How Aarti’s OZiva emerged as a wellness powerhouse",
+        "url": "https://indianexpress.com/article/cities/chandigarh/aarti-gill-oziva-journey-from-rs-20-lakh-debt-to-hul-acquisition-giga-capital-and-shark-tank-india-season-6-11023185/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "CARLSEN",
+      "clue": "Magnus ___ escaped with a draw against Praggnanandhaa at the World Rapid Championship",
+      "topic": "sports",
+      "source": {
+        "title": "Carlsen, Caruana, Arjun, Pragg… and a 15-year-old IM rated 300 points lower: A 6-way tie at top",
+        "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-arjun-erigaisi-praggnanandhaa-6-way-tie-world-rapid-11023241/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "BHATIA",
+      "clue": "Reviewer Anuj ___ ran Hermes Agent on both machines",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Asus Nvidia laptop, Logitech MX Keypad, Epson printer and Ledger Nano: 4 devices to boost productivity",
+        "url": "https://indianexpress.com/article/technology/gadgets/nvidia-laptop-logitech-mx-keypad-epson-printer-and-ledger-nano-4-devices-to-boost-productivity-11022818/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "DIL",
+      "clue": "Director Vamshi Paidipally and producer ___ Raju joined him at Le Reve cinema in Bandra West",
+      "topic": "entertainment",
+      "source": {
+        "title": "Salman Khan cuts birthday cake with Monster makers; Nayanthara calls him her ‘favourite human’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khan-cuts-birthday-cake-with-monster-makers-nayanthara-favourite-human-11022879/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "DUTT",
+      "clue": "Qazi Touqeer shared a photograph with Sanjay ___ a week after the Bigg Boss finale",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 runner-up Qazi Touqeer meets Sanjay Dutt, says ‘Khalnayak hain hum’",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-runner-up-qazi-touqeer-meets-sanjay-dutt-11022484/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "CENTRE",
+      "clue": "The Haryana player trains at the National ___ in Guwahati alongside Tanvi Sharma and Ashmita Chaliha",
+      "topic": "sports",
+      "source": {
+        "title": "Court craft over power: The case for Anmol Kharb in race to 2028 Olympics",
+        "url": "https://indianexpress.com/article/sports/badminton/anmol-kharb-2028-la-los-angeles-olympics-race-india-badminton-11022387/",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "NANI",
+      "clue": "Telugu actor ___ praised both leads in the Christmas release Irandu Vaanam",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nani praises Vishnu Vishal, Mamitha Baiju film Irandu Vaanam: ‘Worked like magic’",
+        "url": "https://indianexpress.com/article/entertainment/tamil/nani-praises-vishnu-vishal-mamitha-baiju-film-irandu-vaanam-11022472/",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CENTRE"
+        },
+        {
+          "word": "3D",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "1A",
+          "guess": "SRI"
+        },
+        {
+          "word": "5D",
+          "guess": "DUTT"
+        },
+        {
+          "word": "7A",
+          "guess": "NANI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "DIL"
+        },
+        {
+          "word": "5D",
+          "guess": "DUTT"
+        },
+        {
+          "word": "7A",
+          "guess": "NANI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4A",
+          "guess": "BHATIA"
+        },
+        {
+          "word": "5D",
+          "guess": "DUTT"
+        },
+        {
+          "word": "7A",
+          "guess": "NANI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

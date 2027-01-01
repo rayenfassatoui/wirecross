@@ -1,0 +1,332 @@
+{
+  "seeds": 5,
+  "dates": [
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "trials": 15,
+  "results": {
+    "cold": {
+      "in_band": 32,
+      "plays": 45,
+      "mean_distance": 0.311,
+      "worst_distance": 2
+    },
+    "trained": {
+      "in_band": 42,
+      "plays": 45,
+      "mean_distance": 0.067,
+      "worst_distance": 1
+    }
+  },
+  "by_seed": [
+    {
+      "seed": 1,
+      "cold": {
+        "in_band": 8,
+        "plays": 9,
+        "mean_distance": 0.222,
+        "worst_distance": 2
+      },
+      "trained": {
+        "in_band": 9,
+        "plays": 9,
+        "mean_distance": 0.0,
+        "worst_distance": 0
+      }
+    },
+    {
+      "seed": 2,
+      "cold": {
+        "in_band": 4,
+        "plays": 9,
+        "mean_distance": 0.556,
+        "worst_distance": 1
+      },
+      "trained": {
+        "in_band": 7,
+        "plays": 9,
+        "mean_distance": 0.222,
+        "worst_distance": 1
+      }
+    },
+    {
+      "seed": 3,
+      "cold": {
+        "in_band": 7,
+        "plays": 9,
+        "mean_distance": 0.222,
+        "worst_distance": 1
+      },
+      "trained": {
+        "in_band": 8,
+        "plays": 9,
+        "mean_distance": 0.111,
+        "worst_distance": 1
+      }
+    },
+    {
+      "seed": 4,
+      "cold": {
+        "in_band": 6,
+        "plays": 9,
+        "mean_distance": 0.333,
+        "worst_distance": 1
+      },
+      "trained": {
+        "in_band": 9,
+        "plays": 9,
+        "mean_distance": 0.0,
+        "worst_distance": 0
+      }
+    },
+    {
+      "seed": 5,
+      "cold": {
+        "in_band": 7,
+        "plays": 9,
+        "mean_distance": 0.222,
+        "worst_distance": 1
+      },
+      "trained": {
+        "in_band": 9,
+        "plays": 9,
+        "mean_distance": 0.0,
+        "worst_distance": 0
+      }
+    }
+  ],
+  "paired_trials": {
+    "trained_better": 10,
+    "tied": 5,
+    "trained_worse": 0
+  },
+  "rows": [
+    {
+      "date": "2026-12-29",
+      "seed": 1,
+      "layouts": 188,
+      "cold": [
+        8,
+        5,
+        6
+      ],
+      "trained": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "seed": 2,
+      "layouts": 186,
+      "cold": [
+        5,
+        4,
+        5
+      ],
+      "trained": [
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "seed": 3,
+      "layouts": 196,
+      "cold": [
+        6,
+        6,
+        6
+      ],
+      "trained": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "seed": 4,
+      "layouts": 196,
+      "cold": [
+        5,
+        7,
+        5
+      ],
+      "trained": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "seed": 5,
+      "layouts": 189,
+      "cold": [
+        7,
+        6,
+        5
+      ],
+      "trained": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "seed": 1,
+      "layouts": 180,
+      "cold": [
+        6,
+        5,
+        6
+      ],
+      "trained": [
+        6,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "seed": 2,
+      "layouts": 179,
+      "cold": [
+        7,
+        5,
+        6
+      ],
+      "trained": [
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "seed": 3,
+      "layouts": 192,
+      "cold": [
+        5,
+        5,
+        4
+      ],
+      "trained": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "seed": 4,
+      "layouts": 185,
+      "cold": [
+        7,
+        6,
+        5
+      ],
+      "trained": [
+        6,
+        5,
+        5
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "seed": 5,
+      "layouts": 193,
+      "cold": [
+        7,
+        5,
+        6
+      ],
+      "trained": [
+        6,
+        5,
+        5
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "seed": 1,
+      "layouts": 220,
+      "cold": [
+        6,
+        5,
+        5
+      ],
+      "trained": [
+        6,
+        5,
+        5
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "seed": 2,
+      "layouts": 220,
+      "cold": [
+        4,
+        4,
+        4
+      ],
+      "trained": [
+        5,
+        4,
+        4
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "seed": 3,
+      "layouts": 221,
+      "cold": [
+        5,
+        4,
+        5
+      ],
+      "trained": [
+        6,
+        5,
+        4
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "seed": 4,
+      "layouts": 219,
+      "cold": [
+        4,
+        5,
+        5
+      ],
+      "trained": [
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "seed": 5,
+      "layouts": 224,
+      "cold": [
+        5,
+        6,
+        5
+      ],
+      "trained": [
+        5,
+        6,
+        5
+      ]
+    }
+  ]
+}

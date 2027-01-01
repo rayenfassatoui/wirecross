@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "QAZI#ASA#",
+    "##A###H##",
+    "##V#M#R##",
+    "#SENATE##",
+    "##R#G#Y##",
+    "ASIAN#A##",
+    "####U#S##",
+    "#MARSH###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "QAZI",
+      "clue": "Touqeer who defended rapper Yung DSA against online criticism after the Bigg Boss finale",
+      "topic": "entertainment",
+      "source": {
+        "title": "Qazi Touqeer applauds Yung DSA’s Bigg Boss win: ‘He has seen poverty very closely’",
+        "url": "https://indianexpress.com/article/entertainment/television/qazi-touqeer-applauds-yung-dsa-bigg-boss-win-seen-poverty-very-closely-11020432/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ZAVERI",
+      "clue": "Mehmood once tried to cast Rajiv Gandhi in a film, according to biographer Hanif ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Drunk’ Mehmood wanted to make Rajiv Gandhi a hero, handed him Rs. 5,000 as signing amount",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/mehmood-wanted-to-rajiv-gandhi-an-actor-offered-him-rs-5000-11020937/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "ASA",
+      "clue": "England batter ___ Tribe will miss the remaining South Africa Tests after eye surgery in Johannesburg",
+      "topic": "sports",
+      "source": {
+        "title": "Why is England’s breakout Test debutant Asa Tribe out of the South Africa series?",
+        "url": "https://indianexpress.com/article/sports/cricket/asa-tribe-ruled-out-south-africa-test-series-emergency-eye-surgery-11021052/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SHREYAS",
+      "clue": "Sunil Gavaskar urged patience with ___ Iyer after India dropped him from the ODI side",
+      "topic": "sports",
+      "source": {
+        "title": "Sunil Gavaskar bats for giving Shreyas Iyer a long rope after ODI drop",
+        "url": "https://indianexpress.com/article/sports/cricket/shreyas-iyer-india-drop-sunil-gavaskar-gautam-gambhir-11021097/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "MAGNUS",
+      "clue": "Arjun Erigaisi is seeded second behind ___ Carlsen in both chess events in Istanbul",
+      "topic": "sports",
+      "source": {
+        "title": "No Gukesh, no issue! Arjun, Pragg and Nihal lead 22-player-strong Indian challenge to Magnus Carlsen",
+        "url": "https://indianexpress.com/article/sports/chess/gukesh-arjun-erigaisi-praggnanandhaa-nihal-sarin-magnus-carlsen-11021158/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "SENATE",
+      "clue": "The US ___ backed the bill unanimously and the House approved it 331-0",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of retaliation",
+        "url": "https://indianexpress.com/article/world/donald-trump-china-ai-chip-export-restrictions-bill-11021101/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ASIAN",
+      "clue": "The ___ Development Bank proposed a $21 billion investment plan for West Bengal manufacturing",
+      "topic": "current_affairs",
+      "source": {
+        "title": "To boost West Bengal manufacturing, ADB calls for $21-billion policy push",
+        "url": "https://indianexpress.com/article/business/west-bengal-manufacturing-adb-calls-policy-push-11020569/",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "MARSH",
+      "clue": "Mitchell ___ cited money and time with his family as reasons for leaving the IPL",
+      "topic": "sports",
+      "source": {
+        "title": "‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement",
+        "url": "https://indianexpress.com/article/sports/cricket/mitchell-marsh-psl-deal-ipl-retirement-amazing-money-11020514/",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "MAGNUS"
+        },
+        {
+          "word": "8A",
+          "guess": "MARSH"
+        },
+        {
+          "word": "4D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "3A",
+          "guess": "ASA"
+        },
+        {
+          "word": "1A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ZAVERI"
+        },
+        {
+          "word": "1A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "4D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "3A",
+          "guess": "ASA"
+        },
+        {
+          "word": "5D",
+          "guess": "MAGNUS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SENATE"
+        },
+        {
+          "word": "7A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "4D",
+          "guess": "SHREYAS"
+        },
+        {
+          "word": "3A",
+          "guess": "ASA"
+        },
+        {
+          "word": "5D",
+          "guess": "MAGNUS"
+        },
+        {
+          "word": "1A",
+          "guess": "QAZI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

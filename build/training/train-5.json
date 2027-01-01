@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "PUNE###M#",
+    "R####TRAL",
+    "I####A#G#",
+    "Y#JUSTIN#",
+    "A##N#A#U#",
+    "NIKIN##S#",
+    "K##T#####",
+    "A########",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PUNE",
+      "clue": "The ___ Grand Tour will welcome UAE Team Emirates XRG in January",
+      "topic": "sports",
+      "source": {
+        "title": "Tour de France winning team to participate in Pune Grand Tour",
+        "url": "https://indianexpress.com/article/cities/pune/tour-de-france-winning-team-participate-pune-grand-tour-11024660/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "PRIYANKA",
+      "clue": "___ Gandhi Vadra said Congress had waited six days for a response to its proposal",
+      "topic": "current_affairs",
+      "source": {
+        "title": "After ‘gaddar’ row, Samajwadi Party sets a UP alliance condition for Congress",
+        "url": "https://indianexpress.com/article/political-pulse/rahul-gandhi-akhilesh-yadav-congress-samajwadi-party-alliance-gaddar-11024190/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "MAGNUS",
+      "clue": "Pranav beat Praggnanandhaa while Nodirbek Abdusattorov held ___ Carlsen to a draw",
+      "topic": "sports",
+      "source": {
+        "title": "Miracle of Istanbul: 45th seed Pranav beats Pragg, ends Magnus Carlsen’s reign to become World Rapid Champion",
+        "url": "https://indianexpress.com/article/sports/chess/pranav-praggnanandhaa-magnus-carlsen-world-rapid-champion-11024700/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "TRAL",
+      "clue": "The Operation ___ trailer pairs Jayasurya and Ritika Singh as intelligence officers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Operation Tral trailer: Jayasurya, Ritika Singh go off-book as NIA officers in new actioner",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/operation-tral-trailer-jayasurya-ritika-singh-go-off-book-as-nia-officers-in-new-actioner-11024555/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "TATA",
+      "clue": "Maharashtra's charity commissioner gave ___ Trusts until January 15 to settle a dispute",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End power struggle by January 15 or face action: Ultimatum to Tata Trusts",
+        "url": "https://indianexpress.com/article/business/maharashtra-charity-commissioner-ultimatum-tata-trusts-srtt-sdtt-january-15-settlement-11024582/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "JUSTIN",
+      "clue": "Marketing chief ___ Kim said the early start would allow customers to test production models",
+      "topic": "current_affairs",
+      "source": {
+        "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-11023643/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "UNIT",
+      "clue": "The Malayalam comedy Bethlehem Kudumba ___, co-starring Nivin Pauly, contributed more than Rs 332 crore",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘India’s biggest female superstar’ Mamitha Baiju Rs 55 cr shy of crossing Rs 1,000 cr in 2026",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/mamitha-baiju-irandu-vaanam-box-office-rs-1000-crore-2026-milestone-11024068/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "NIKIN",
+      "clue": "Jose who marked his fourth consecutive Vijay Hazare Trophy century with a quiet bat salute",
+      "topic": "sports",
+      "source": {
+        "title": "Nikin Jose: five Vijay Hazare hundreds, no celebrations",
+        "url": "https://indianexpress.com/article/sports/cricket/nikin-jose-interview-five-vijay-hazare-hundreds-no-celebration-11024464/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "MAGNUS"
+        },
+        {
+          "word": "6A",
+          "guess": "NIKIN"
+        },
+        {
+          "word": "3A",
+          "guess": "TRAL"
+        },
+        {
+          "word": "3D",
+          "guess": "TATA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "UNIT"
+        },
+        {
+          "word": "3A",
+          "guess": "TRAL"
+        },
+        {
+          "word": "3D",
+          "guess": "TATA"
+        },
+        {
+          "word": "1A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "MAGNUS"
+        },
+        {
+          "word": "6A",
+          "guess": "NIKIN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "JUSTIN"
+        },
+        {
+          "word": "3D",
+          "guess": "TATA"
+        },
+        {
+          "word": "1D",
+          "guess": "PRIYANKA"
+        },
+        {
+          "word": "3A",
+          "guess": "TRAL"
+        },
+        {
+          "word": "1A",
+          "guess": "PUNE"
+        },
+        {
+          "word": "2D",
+          "guess": "MAGNUS"
+        },
+        {
+          "word": "6A",
+          "guess": "NIKIN"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}
