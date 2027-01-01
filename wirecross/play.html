@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wirecross · The news in eight clues</title>
+<style>
+:root{--paper:#f9f7ef;--ink:#132b27;--green:#085748;--rule:#cccfc3;--wash:#daebe3;--gold:#ffda78;--muted:#4f625b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.42 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:24px 30px 52px}button,select{cursor:pointer;font:inherit;color:inherit;background:transparent;border:1px solid #a4b1a8;padding:8px 14px;border-radius:5px;font-size:14px;font-weight:600}button:disabled{opacity:.45;cursor:auto}button:hover:not(:disabled),select:hover{background:var(--wash)}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #c66c22;outline-offset:3px}
+header,.bar,.actions,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:10px 0 19px;border-top:5px solid var(--ink);border-bottom:1px solid var(--ink)}h1{font:900 clamp(38px,5vw,56px)/1 Georgia,serif;margin:0;letter-spacing:-2.5px}h1 span{color:var(--green);font-style:italic}.kicker,h2,.tag{font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}.kicker{color:var(--muted);margin:6px 0 0 2px}.bar{margin:16px 0}.switch{display:flex;gap:3px;background:#e3e7dd;padding:3px;border-radius:7px}.switch button{border:0}.switch button[aria-pressed=true],.primary,.primary:hover:not(:disabled){color:white;background:var(--green)}.status{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}.puzzle{display:grid;grid-template-columns:minmax(310px,465px) 1fr;gap:clamp(22px,4vw,55px);align-items:start}.active{display:flex;align-items:center;gap:14px;background:var(--wash);padding:13px 16px;min-height:85px;border-left:4px solid var(--green);font:17px/1.35 Georgia,serif}.active b{font:800 17px system-ui;color:var(--green)}
+#grid{display:grid;grid-template-columns:repeat(9,1fr);background:var(--ink);border:2px solid var(--ink);gap:1px;aspect-ratio:1;margin:12px 0 14px;container-type:inline-size}.square{background:#fffefa;position:relative;min-width:0}.square small{position:absolute;top:2%;left:6%;font:600 2.4cqw/1.3 system-ui;pointer-events:none}.word{background:#bcdfd5}.square.cursor{background:var(--gold);box-shadow:inset 0 0 0 2px #a6660b}.square input{appearance:none;position:absolute;inset:0;width:100%;height:100%;min-width:0;border:0;outline:none;border-radius:0;cursor:pointer;text-align:center;background:transparent;color:var(--ink);font:650 6.1cqw/1 system-ui;caret-color:transparent;padding:7% 0 0}.square input:focus-visible{outline:2px solid #924611;outline-offset:-2px}.square input::selection{background:transparent}.square.hint input{color:#935717}.actions{justify-content:flex-start;gap:8px}#feedback{min-height:1.6em;font-size:14px;margin:9px 0 0;color:var(--green);font-weight:600}
+h2{margin:0 0 4px;padding:5px 0 9px;border-bottom:2px solid var(--ink)}.list+h2{margin-top:20px}.clue{display:grid;grid-template-columns:27px auto;gap:2px;align-items:baseline;width:100%;border:none;border-radius:0;border-bottom:1px solid var(--rule);text-align:left;padding:11px 9px;font:16px/1.42 Georgia,serif}.clue b{font:700 13px system-ui;color:var(--green)}.clue small{font:13px system-ui;color:var(--muted);white-space:nowrap}.clue.selected{background:var(--wash)}.clue.solved b:after{content:' ✓'}.clue.solved{color:var(--muted)}[hidden]{display:none!important}details{border-top:1px solid var(--ink);margin-top:22px;padding-top:16px}summary{cursor:pointer;font-weight:650}li{margin:8px 0}a{color:var(--green)}footer{margin-top:22px;color:var(--muted);font-size:13px}#watch select{max-width:100%;flex:1}
+@media(max-width:790px){main{padding:14px 16px 30px;max-width:540px}.puzzle{grid-template-columns:1fr;gap:12px}header{padding:12px 0}#date{font-size:13px;padding:8px 5px}.bar{margin:12px 0}.active{min-height:75px;font-size:16px}button,select{padding:8px 10px}.status{font-size:13px}.clue{padding:12px 6px}.kicker{font-size:10px}.square small{font-size:2.65cqw}}
+/* Reader mode freezes interaction, but the clues still need to be readable. */
+.clue:disabled { opacity: 1; color: var(--ink); -webkit-text-fill-color: currentColor; }
+</style>
+</head>
+<body>
+<main>
+<header><div><h1>Wire<span>cross</span></h1><p class="kicker">The news in eight clues</p></div><select id="date" aria-label="News edition"></select></header>
+<div class="bar"><div class="switch"><button id="manual" aria-pressed="true">Play</button><button id="replay" aria-pressed="false">Watch a reader</button></div><span id="progress" class="status" aria-live="polite"></span></div>
+<div class="puzzle">
+<section aria-label="Crossword">
+<div class="active"><b id="number"></b><span id="prompt"></span></div>
+<div id="grid" role="group" aria-label="Nine by nine crossword"></div>
+<div class="actions" id="controls"><button class="primary" id="check">Check word</button><button id="hint">Reveal letter</button><button id="clear">Clear word</button></div>
+<div class="actions" id="watch" hidden><select id="reader" aria-label="Reader"><option>Sports fan</option><option>Entertainment fan</option><option>Current affairs fan</option></select><button id="back">Back</button><button id="next" class="primary">Next guess</button></div>
+<div id="feedback" role="status"></div>
+</section>
+<section id="clues" aria-label="Clues"></section>
+</div>
+<details id="sources"><summary>Read the eight stories · headlines contain spoilers</summary><ol id="links"></ol></details>
+<footer>Choose a clue, then type. Use the arrow keys to move. Tap a crossing twice or press Space to turn. Reader replays use the submitted attempt logs, not a new simulation.</footer>
+</main>
+<script type="application/json" id="data">__EDITIONS__</script>
+<script>
+'use strict';
+const editions = JSON.parse(document.getElementById('data').textContent);
+const $ = id => document.getElementById(id);
+const states = editions.map(() => ({letters:{}, hints:new Set()}));
+const element = (tag, text) => { const el = document.createElement(tag); if (text !== undefined) el.textContent = text; return el; };
+let puzzle, words, state, selected, cursor, watching=false, step=0;
+let fields = new Map();
+const play = () => puzzle.plays[$('reader').selectedIndex];
+const idWord = id => words.find(w => w.id === id);
+const entriesAt = index => words.filter(w => w.cells.includes(index));
+const correct = w => w.cells.every((index, i) => fields.get(index).value === w.answer[i]);
+function draw() {
+  $('number').textContent=selected.id;
+  $('prompt').textContent=`${selected.clue} (${selected.answer.length})`;
+  for (const [index, input] of fields) {
+    input.parentNode.classList.toggle('word',selected.cells.includes(index));
+    input.parentNode.classList.toggle('cursor',index===cursor && !watching);
+    input.parentNode.classList.toggle('hint',!watching && state.hints.has(index));
+  }
+  for (const w of words) {
+    w.button.classList.toggle('selected',w===selected);
+    w.button.classList.toggle('solved',correct(w));
+    w.button.setAttribute('aria-pressed',String(w===selected));
+  }
+  const solved=words.filter(correct).length;
+  $('progress').textContent=watching ? `Guess ${step}/${play().attempts.length} · ${solved} solved` : `${solved} of 8 solved`;
+  if (!watching && solved===8) $('feedback').textContent=`Edition complete. ${state.hints.size} letters revealed.`;
+}
+function move(w, index, focus=true) {
+  selected=w; cursor=index; $('feedback').textContent=''; draw();
+  if (focus && !watching) { const input=fields.get(index); input.focus({preventScroll:true}); input.select(); }
+}
+function choose(index, turn=false) {
+  const options=entriesAt(index);
+  const next=options.includes(selected) && !turn ? selected : options.find(w=>w!==selected) || options[0];
+  move(next,index);
+}
+function put(index, value) {
+  fields.get(index).value=value;
+  state.letters[index]=value;state.hints.delete(index);
+}
+function keyboard(e, index) {
+  if (watching) return;
+  const pos=selected.cells.indexOf(index);
+  if (e.key==='Backspace'||e.key==='Delete') {
+    e.preventDefault();
+    const target=e.key==='Backspace' && !fields.get(index).value && pos>0 ? selected.cells[pos-1] : index;
+    put(target,''); move(selected,target);
+  } else if (e.key===' '||e.key==='Enter') {
+    e.preventDefault(); choose(index,true);
+  } else {
+    const delta={ArrowLeft:-1,ArrowRight:1,ArrowUp:-9,ArrowDown:9}[e.key];
+    if (!delta) return;
+    e.preventDefault();
+    if (Math.abs(delta)===1 && Math.floor(index/9)!==Math.floor((index+delta)/9)) return;
+    const w=entriesAt(index).find(w=>w.cells.includes(index+delta));
+    if (w) move(w,index+delta);
+  }
+}
+function makeSquare(index) {
+  const hits=entriesAt(index), square=element('div');
+  if (!hits.length) return square;
+  square.className='square';
+  const start=hits.find(w=>w.cells[0]===index);
+  if (start) square.append(element('small',start.id.slice(0,-1)));
+  const input=element('input');fields.set(index,input);
+  input.autocomplete='off';input.spellcheck=false;input.autocapitalize='characters';
+  input.setAttribute('aria-label',`Row ${Math.floor(index/9)+1}, column ${index%9+1}: ${hits.map(w=>w.id).join(' and ')}`);
+  input.addEventListener('focus',()=>{ if(!watching && cursor!==index) move(hits.includes(selected)?selected:hits[0],index,false); input.select(); });
+  let repeat=false;
+  input.addEventListener('pointerdown',()=>{repeat=cursor===index && document.activeElement===input;});
+  input.addEventListener('click',()=>{if(!watching) choose(index,repeat);repeat=false;});
+  input.addEventListener('keydown',e=>keyboard(e,index));
+  input.addEventListener('input',e=>{
+    const value=(e.data || input.value).toUpperCase().replace(/[^A-Z]/g,'');
+    if(!value){put(index,'');draw();return;}
+    let pos=selected.cells.indexOf(index);
+    for (const letter of value) { if (pos===selected.cells.length) break;put(selected.cells[pos++],letter); }
+    move(selected,selected.cells[Math.min(pos,selected.cells.length-1)]);
+  });
+  square.append(input);return square;
+}
+function replay() {
+  const p=play();
+  for(const input of fields.values()) input.value='';
+  selected=step?idWord(p.attempts[step-1].word):words[0];
+  for(const {word,guess} of p.attempts.slice(0,step)) {
+    const w=idWord(word);
+    if(guess===w.answer) w.cells.forEach((i,n)=>fields.get(i).value=guess[n]);
+  }
+  $('back').disabled=!step;$('next').disabled=step===p.attempts.length;
+  const last=p.attempts[step-1];
+  let line=last ? `${last.word} · ${last.guess||'No guess'} · ${last.guess===selected.answer?'correct':'miss'}.` : 'Only correct guesses leave letters on the board.';
+  if($('next').disabled) line+=p.gave_up?' Miss limit reached.':' All clues tried.';
+  $('feedback').textContent=line;draw();
+}
+function mode(watch) {
+  watching=watch;step=0;
+  $('manual').setAttribute('aria-pressed',String(!watch));$('replay').setAttribute('aria-pressed',String(watch));
+  $('controls').hidden=watch;$('watch').hidden=!watch;
+  words.forEach(w=>w.button.disabled=watch);
+  for(const [index,input] of fields){input.readOnly=watch;input.tabIndex=watch?-1:0;input.value=state.letters[index]||'';}
+  if(watch) replay();else move(words[0],words[0].cells[0],false);
+}
+function load() {
+  const index=$('date').selectedIndex; puzzle=editions[index];state=states[index];
+  fields=new Map();
+  words=puzzle.words.map(w=>({...w,cells:Array.from(w.answer,(_,i)=>(w.row-1)*9+w.col-1+i*(w.direction==='down'?9:1))}));
+  $('grid').replaceChildren(...Array.from({length:81},(_,i)=>makeSquare(i)));
+  $('clues').replaceChildren();$('links').replaceChildren();$('sources').open=false;
+  for(const direction of ['across','down']) {
+    const list=element('div');list.className='list';$('clues').append(element('h2',direction),list);
+    for(const w of words.filter(w=>w.direction===direction)) {
+      const button=element('button'), text=element('span',w.clue+' ');w.button=button;button.className='clue';
+      text.append(element('small',`(${w.answer.length})`));button.append(element('b',w.id.slice(0,-1)),text);
+      button.onclick=()=>{move(w,w.cells.find(i=>!fields.get(i).value)??w.cells[0]);if(matchMedia('(max-width: 790px)').matches) $('grid').scrollIntoView({block:'center'});};list.append(button);
+    }
+  }
+  for(const w of words){const li=element('li'), a=element('a',`${w.id} · ${w.source.title}`);a.href=w.source.url;a.target='_blank';a.rel='noopener noreferrer';li.append(a);$('links').append(li);}
+  mode(watching);
+}
+$('date').append(...editions.map(p=>element('option',new Date(p.news_date+'T12:00:00Z').toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'}))));
+$('date').onchange=load;$('manual').onclick=()=>mode(false);$('replay').onclick=()=>mode(true);
+$('reader').onchange=()=>{step=0;replay();};$('next').onclick=()=>{step++;replay();};$('back').onclick=()=>{step--;replay();};
+$('check').onclick=()=>{$('feedback').textContent=correct(selected)?`${selected.id} is correct.`:selected.cells.some(i=>!fields.get(i).value)?'There are still blank squares.':'Not quite. Try the crossings.';draw();};
+$('hint').onclick=()=>{put(cursor,selected.answer[selected.cells.indexOf(cursor)]);state.hints.add(cursor);$('feedback').textContent='One letter revealed.';draw();};
+$('clear').onclick=()=>{for(const i of selected.cells)if(!entriesAt(i).some(w=>w!==selected&&correct(w)))put(i,'');move(selected,selected.cells[0]);};
+load();
+</script>
+</body>
+</html>

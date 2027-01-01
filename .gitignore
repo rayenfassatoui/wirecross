@@ -1,0 +1,10 @@
+# Supplied for private validation, not part of this implementation.
+/check_puzzle.py
+/sample_puzzle.json
+/build/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.venv/
